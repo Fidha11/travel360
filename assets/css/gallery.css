@@ -1,0 +1,20 @@
+/* Travel360 gallery; independent from the existing theme stylesheet. */
+.t360-preview,.t360-carousel,.t360-full {min-width:0;max-width:100%}
+.t360-track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:thin;overscroll-behavior-x:contain;border-radius:12px;scroll-behavior:smooth}
+.t360-slide{flex:0 0 100%;width:100%;min-width:0;scroll-snap-align:start;margin:0;display:flex;flex-direction:column}
+.t360-picture{aspect-ratio:16/9;overflow:hidden;background:#263e36;position:relative;display:grid;place-items:center}
+.t360-picture img{width:100%;height:100%;object-fit:cover;display:block;position:absolute;inset:0}
+.t360-picture img[hidden],.t360-missing[hidden],.t360-full button[hidden]{display:none!important}
+.t360-missing{color:#fff;padding:10px;text-align:center}
+.t360-slide figcaption{display:flex;flex-direction:column;gap:3px;padding:8px 10px;overflow-wrap:anywhere;font-size:.86rem}
+.t360-slide figcaption small{font-size:.73rem;line-height:1.45}
+.t360-controls{display:flex;align-items:center;justify-content:center;gap:12px;padding:4px 8px 8px}
+.t360-controls button{width:36px;height:36px;padding:0!important;min-width:0;font-size:1.35rem;line-height:1;border-radius:50%;background:#24574a;color:white;border:0;cursor:pointer}
+.t360-count{font-size:.8rem;font-variant-numeric:tabular-nums}
+.t360-more{margin:4px 10px 10px;max-width:calc(100% - 20px);font-size:.86rem}
+.t360-full h3{margin:18px 0 8px}
+.t360-full .t360-picture{aspect-ratio:16/10}
+.t360-full .t360-picture img{object-fit:contain;background:#152821}
+.t360-full .t360-status{font-size:.85rem;margin-top:8px}
+.t360-empty{padding:12px}
+@media(prefers-reduced-motion:reduce){.t360-track{scroll-behavior:auto}}
